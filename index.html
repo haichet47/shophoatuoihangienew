@@ -859,5 +859,40 @@ initSlider("tot-nghiep", "viewAllTotNghiep");
     .btn-view-all:hover {
   background-color: #0056b3;
     }
+/* ✅ Responsive cho thiết bị nhỏ */
+@media (max-width: 1024px) {
+  .product-card {
+    flex: 0 0 calc(100% / 3); /* 3 sản phẩm mỗi hàng trên tablet */
+  }
+}
+
+@media (max-width: 768px) {
+  .product-card {
+    flex: 0 0 calc(100% / 2); /* 2 sản phẩm mỗi hàng trên điện thoại ngang */
+  }
+}
+
+@media (max-width: 480px) {
+  .product-card {
+    flex: 0 0 100%; /* 1 sản phẩm mỗi hàng trên điện thoại nhỏ */
+  }
+
+  .slider-btn {
+    display: none; /* Ẩn nút trượt cho đỡ rối trên màn nhỏ */
+  }
+
+  .btn-view-all {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .product-name, .product-price {
+    font-size: 14px;
+  }
+
+  .section-title {
+    font-size: 18px;
+  }
+}
 </style>
 </html>   
