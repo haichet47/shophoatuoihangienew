@@ -894,5 +894,119 @@ initSlider("tot-nghiep", "viewAllTotNghiep");
     font-size: 18px;
   }
 }
+/* === RESPONSIVE HEADER & MENU === */
+@media (max-width: 1024px) {
+  .top-bar {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .logo {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .logo img {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto;
+  }
+
+  .logo span {
+    font-size: 48px !important;
+  }
+
+  .search {
+    margin-top: 10px;
+  }
+
+  .search input {
+    width: 70%;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 10px;
+  }
+
+  .navbar li a {
+    font-size: 20px;
+  }
+
+  .banner img {
+    height: 260px;
+    object-fit: cover;
+  }
+}
+
+/* --- Mobile dưới 768px --- */
+@media (max-width: 768px) {
+  .top-bar {
+    flex-direction: column;
+    padding: 10px;
+  }
+
+  .logo img {
+    width: 140px;
+    height: 140px;
+  }
+
+  .logo span {
+    font-size: 36px !important;
+  }
+
+  .search {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .search input {
+    width: 80%;
+    font-size: 14px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .navbar li a {
+    font-size: 18px;
+    padding: 6px 0;
+  }
+
+  .banner img {
+    height: 220px;
+  }
+}
+
+/* --- Điện thoại nhỏ dưới 480px --- */
+@media (max-width: 480px) {
+  .logo img {
+    width: 120px;
+    height: 120px;
+  }
+
+  .logo span {
+    font-size: 28px !important;
+  }
+
+  .contact-links {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .navbar li a {
+    font-size: 16px;
+  }
+
+  .banner img {
+    height: 180px;
+  }
+}
 </style>
 </html>   
